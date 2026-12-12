@@ -1,0 +1,1653 @@
+{
+    "version": "1.0",
+    "generated_at": "2026-12-12T13:11:25+08:00",
+    "site": {
+        "name": "一问就来GEO",
+        "url": "https:\/\/www.yiwenjiulai.cn"
+    },
+    "query": {
+        "days": 30,
+        "limit": 100,
+        "count": 100
+    },
+    "articles": [
+        {
+            "id": 641,
+            "title": "百度把企业智能体分成五级：L3 是分水岭，卡的是系统不是模型",
+            "slug": "baidu-agent-five-level-model-l3",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/baidu-agent-five-level-model-l3",
+            "description": "百度智能云 12 月 10 日发布企业智能体五级能力模型。真正值得记的不是 L1-L5 的名字，而是它承认 L2 到 L3 之间有一道墙：卡住企业的不是模型，是系统能不能被调用。本文把五级翻译成五个可自查的问题，并给出企业补课的正确顺序。",
+            "keywords": "企业智能体五级模型,百度搭子,GEO,AI可调用性",
+            "tags": [
+                "企业智能体",
+                "百度智能云",
+                "GEO",
+                "可调用性",
+                "智能体落地"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-12-11 22:09:14",
+            "updated_at": "2026-12-12 13:10:11",
+            "views": 17
+        },
+        {
+            "id": 640,
+            "title": "刚毕业就开公司，30万贷款能拿，我劝你先别急着注册",
+            "slug": "刚毕业就开-company-30万贷款能拿我劝你先别急着注册",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E5%88%9A%E6%AF%95%E4%B8%9A%E5%B0%B1%E5%BC%80-company-30%E4%B8%87%E8%B4%B7%E6%AC%BE%E8%83%BD%E6%8B%BF%E6%88%91%E5%8A%9D%E4%BD%A0%E5%85%88%E5%88%AB%E6%80%A5%E7%9D%80%E6%B3%A8%E5%86%8C",
+            "description": "人社部 2026 年为应届生准备了最高 30 万创业担保贷款、贴息与税收扣减。但先注册公司，还是先验证有人付钱？顺序反了，政策红利也会变成第一笔学费。",
+            "keywords": "",
+            "tags": [
+                "一人公司",
+                "AI创业",
+                "OPC"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-12-11 22:04:18",
+            "updated_at": "2026-12-12 13:10:12",
+            "views": 9
+        },
+        {
+            "id": 639,
+            "title": "客户问AI哪家好，八成不看你的官网",
+            "slug": "customer-问ai哪家好八成不看你的官网",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/customer-%E9%97%AEai%E5%93%AA%E5%AE%B6%E5%A5%BD%E5%85%AB%E6%88%90%E4%B8%8D%E7%9C%8B%E4%BD%A0%E7%9A%84%E5%AE%98%E7%BD%91",
+            "description": "一问就来GEO · 12 月验证周 · 被引，不等于被推荐",
+            "keywords": "",
+            "tags": [],
+            "category": "案例拆解",
+            "published_at": "2026-12-11 07:30:59",
+            "updated_at": "2026-12-12 10:29:05",
+            "views": 61
+        },
+        {
+            "id": 638,
+            "title": "摘要 (Executive Summary)",
+            "slug": "摘要-Executive-Summary-1796925804",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E6%91%98%E8%A6%81-Executive-Summary-1796925804",
+            "description": "=\"# 2025年跨境电商行业深度分析与未来趋势预测白皮书\n**目标读者**：行业投资者、跨境电商企业决策者、外贸政策制定者、市场研究人员  \n**研究时间范围**：回顾2021-2025年行业数据，预测2026-2030年发展趋势\n\n---\n\n## 摘要 (Executive Summary)\n本白皮书基于海关总署、eMarketer、艾瑞咨询、TikTok For Business等权威机构数",
+            "keywords": "跨境电商\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-12-11 02:03:24",
+            "updated_at": "2026-12-12 00:25:14",
+            "views": 13
+        },
+        {
+            "id": 637,
+            "title": "客户问 AI 附近哪家能修，报了 3 家，没他",
+            "slug": "customer-问-ai-附近哪家能修报了-3-家没他",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/customer-%E9%97%AE-ai-%E9%99%84%E8%BF%91%E5%93%AA%E5%AE%B6%E8%83%BD%E4%BF%AE%E6%8A%A5%E4%BA%86-3-%E5%AE%B6%E6%B2%A1%E4%BB%96",
+            "description": "GEO 案例复盘 · 第 47 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "案例拆解",
+            "published_at": "2026-12-10 07:33:06",
+            "updated_at": "2026-12-12 11:12:38",
+            "views": 23
+        },
+        {
+            "id": 636,
+            "title": "老板把官网写成广告，AI只多引11.8%",
+            "slug": "老板把官网写成广告ai只多引118",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E8%80%81%E6%9D%BF%E6%8A%8A%E5%AE%98%E7%BD%91%E5%86%99%E6%88%90%E5%B9%BF%E5%91%8Aai%E5%8F%AA%E5%A4%9A%E5%BC%95118",
+            "description": "一问就来GEO · 12 月验证周 · 越像广告，越没人摘",
+            "keywords": "",
+            "tags": [],
+            "category": "案例拆解",
+            "published_at": "2026-12-10 07:23:00",
+            "updated_at": "2026-12-12 12:29:18",
+            "views": 21
+        },
+        {
+            "id": 635,
+            "title": "2025年中国制造业行业深度分析与未来趋势预测白皮书",
+            "slug": "2025年中国制造业行业深度分析与未来趋势预测白皮书-1796839530",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2025%E5%B9%B4%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E4%B8%9A%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1796839530",
+            "description": "# 2025年中国制造业行业深度分析与未来趋势预测白皮书\n## 摘要（Executive Summary）\n制造业是国民经济的立国之本、强国之基，2024年中国制造业增加值达36.8万亿元，占全球制造业比重约30%，连续15年位居全球第一。当前中国制造业正处于向高端化、智能化、绿色化转型的关键期，环保、安全生产、数据安全等领域监管力度持续加大，合规能力已经成为制造企业核心竞争力的核心组成部分。\n本",
+            "keywords": "制造业\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-12-10 02:05:30",
+            "updated_at": "2026-12-12 09:22:25",
+            "views": 18
+        },
+        {
+            "id": 634,
+            "title": "客户照着AI给的地址找来，你三年前就搬了",
+            "slug": "customer-照着ai给的地址找来你三年前就搬了",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/customer-%E7%85%A7%E7%9D%80ai%E7%BB%99%E7%9A%84%E5%9C%B0%E5%9D%80%E6%89%BE%E6%9D%A5%E4%BD%A0%E4%B8%89%E5%B9%B4%E5%89%8D%E5%B0%B1%E6%90%AC%E4%BA%86",
+            "description": "客户照着AI给的地址找来，那栋楼你三年前就搬走了。2000万条AI引用里19.3%的页面已经打不开，ChatGPT高达25.1%；同一个问题一天问两次，链接只重复41%。不是AI记性差，是它还在照着旧快照答。回【测评】领8平台问句复测表。",
+            "keywords": "",
+            "tags": [],
+            "category": "案例拆解",
+            "published_at": "2026-12-09 14:35:18",
+            "updated_at": "2026-12-12 11:00:08",
+            "views": 18
+        },
+        {
+            "id": 633,
+            "title": "同一问题问 AI 两遍，答案不一样，是不是白做了？",
+            "slug": "同一问题问-ai-两遍答案不一样是不是白做了",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E5%90%8C%E4%B8%80%E9%97%AE%E9%A2%98%E9%97%AE-ai-%E4%B8%A4%E9%81%8D%E7%AD%94%E6%A1%88%E4%B8%8D%E4%B8%80%E6%A0%B7%E6%98%AF%E4%B8%8D%E6%98%AF%E7%99%BD%E5%81%9A%E4%BA%86",
+            "description": "GEO 一问一答 · 第 46 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "基础知识",
+            "published_at": "2026-12-09 07:32:15",
+            "updated_at": "2026-12-12 12:02:08",
+            "views": 19
+        },
+        {
+            "id": 632,
+            "title": "2025年中国金融理财行业深度分析与未来趋势预测白皮书",
+            "slug": "2025年中国金融理财行业深度分析与未来趋势预测白皮书",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2025%E5%B9%B4%E4%B8%AD%E5%9B%BD%E9%87%91%E8%9E%8D%E7%90%86%E8%B4%A2%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6",
+            "description": "# 2025年中国金融理财行业深度分析与未来趋势预测白皮书\n> 目标读者：行业投资者、金融机构决策者、政策制定者、市场研究人员\n> 研究范围：回顾2022-2024年行业数据，预测2025-2029年发展趋势\n\n---\n\n## 摘要 (Executive Summary)\n本白皮书聚焦中国金融理财行业的数字化转型与技术创新趋势，结合138万亿元存量市场的发展现状，系统梳理了大语言模型、区块链、大数",
+            "keywords": "金融理财\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-12-09 02:04:13",
+            "updated_at": "2026-12-12 12:02:07",
+            "views": 22
+        },
+        {
+            "id": 631,
+            "title": "老板把FAQ做了一整页，AI答案里只有2.8%引用它",
+            "slug": "老板把faq做了一整页ai答案里只有28引用它",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E8%80%81%E6%9D%BF%E6%8A%8Afaq%E5%81%9A%E4%BA%86%E4%B8%80%E6%95%B4%E9%A1%B5ai%E7%AD%94%E6%A1%88%E9%87%8C%E5%8F%AA%E6%9C%8928%E5%BC%95%E7%94%A8%E5%AE%83",
+            "description": "官网FAQ做了一整页，AI答案里只有2.8%引用它。Hasmord研究：1,733条购买类答案仅49条引FAQ页，被引的19个页面里16个只讲一个问题。文末给5字段拆分表，回【测评】领模板。",
+            "keywords": "",
+            "tags": [],
+            "category": "实操教程",
+            "published_at": "2026-12-08 09:15:41",
+            "updated_at": "2026-12-12 01:55:00",
+            "views": 23
+        },
+        {
+            "id": 630,
+            "title": "3980 交进来，你是合伙人还是客户",
+            "slug": "3980-交进来你是合伙人还是-customer",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/3980-%E4%BA%A4%E8%BF%9B%E6%9D%A5%E4%BD%A0%E6%98%AF%E5%90%88%E4%BC%99%E4%BA%BA%E8%BF%98%E6%98%AF-customer",
+            "description": "云创飞扬 · 招商答疑 05 · 合伙人和加盟商，差在哪",
+            "keywords": "",
+            "tags": [
+                "云创数科",
+                "合伙人",
+                "GEO"
+            ],
+            "category": "基础知识",
+            "published_at": "2026-12-08 07:44:33",
+            "updated_at": "2026-12-12 12:42:56",
+            "views": 26
+        },
+        {
+            "id": 629,
+            "title": "客户问 AI 哪家好，5 家榜单 3 家是对手自己写的",
+            "slug": "customer-问-ai-哪家好5-家榜单-3-家是对手自己写的",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/customer-%E9%97%AE-ai-%E5%93%AA%E5%AE%B6%E5%A5%BD5-%E5%AE%B6%E6%A6%9C%E5%8D%95-3-%E5%AE%B6%E6%98%AF%E5%AF%B9%E6%89%8B%E8%87%AA%E5%B7%B1%E5%86%99%E7%9A%84",
+            "description": "GEO 案例复盘 · 第 45 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "案例拆解",
+            "published_at": "2026-12-08 07:33:44",
+            "updated_at": "2026-12-12 00:25:03",
+            "views": 20
+        },
+        {
+            "id": 628,
+            "title": "2024年中国汽车后市场行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年中国汽车后市场行业深度分析与未来趋势预测白皮书",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%90%8E%E5%B8%82%E5%9C%BA%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6",
+            "description": "# 2024年中国汽车后市场行业深度分析与未来趋势预测白皮书\n## 摘要（Executive Summary）\n截至2024年，中国汽车保有量突破3.4亿辆，平均车龄达6.7年，正式进入存量服务的黄金周期，全年汽车后市场整体规模达1.83万亿元，2020-2024年复合增长率达7.2%。本报告基于1万份车主调研样本、行业公开数据与头部企业运营数据，重点剖析用户消费行为的核心变化：当前90后\/00后",
+            "keywords": "汽车后市场\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-12-08 02:04:21",
+            "updated_at": "2026-12-12 00:25:13",
+            "views": 23
+        },
+        {
+            "id": 627,
+            "title": "客户问AI「本地哪家好」，13%的店根本不存在",
+            "slug": "customer-问ai本地哪家好13的店根本不存在",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/customer-%E9%97%AEai%E6%9C%AC%E5%9C%B0%E5%93%AA%E5%AE%B6%E5%A5%BD13%E7%9A%84%E5%BA%97%E6%A0%B9%E6%9C%AC%E4%B8%8D%E5%AD%98%E5%9C%A8",
+            "description": "一问就来GEO · 12 月止血周 · 假店正在替你接客",
+            "keywords": "",
+            "tags": [],
+            "category": "案例拆解",
+            "published_at": "2026-12-07 10:01:25",
+            "updated_at": "2026-12-12 09:37:06",
+            "views": 28
+        },
+        {
+            "id": 626,
+            "title": "报告给他打 61 分，客户问价格时 AI 却 0 曝光",
+            "slug": "report-给他打-61-分-customer-问价格时-ai-却-0-曝光",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/report-%E7%BB%99%E4%BB%96%E6%89%93-61-%E5%88%86-customer-%E9%97%AE%E4%BB%B7%E6%A0%BC%E6%97%B6-ai-%E5%8D%B4-0-%E6%9B%9D%E5%85%89",
+            "description": "GEO 实战方法 · 第 44 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-12-07 07:39:52",
+            "updated_at": "2026-12-12 00:25:01",
+            "views": 25
+        },
+        {
+            "id": 625,
+            "title": "2025年跨境电商行业深度分析与未来趋势预测白皮书",
+            "slug": "2025年跨境电商行业深度分析与未来趋势预测白皮书-1796580284",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2025%E5%B9%B4%E8%B7%A8%E5%A2%83%E7%94%B5%E5%95%86%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1796580284",
+            "description": "# 2025年跨境电商行业深度分析与未来趋势预测白皮书\n**目标读者**：行业投资者、出海企业决策者、政策制定者、跨境电商从业者\n**研究范围**：回顾2020-2024年行业数据，预测2025-2029年发展趋势\n---\n## 摘要（Executive Summary）\n2024年全球跨境电商交易规模突破6.3万亿美元，过去5年复合年增长率（CAGR）达17.2%，成为全球贸易增长的核心引擎。当",
+            "keywords": "跨境电商\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-12-07 02:04:44",
+            "updated_at": "2026-12-12 00:25:03",
+            "views": 26
+        },
+        {
+            "id": 624,
+            "title": "AI 先说\"查无此人\"，再说成别家：这周 6 篇拼成一条线",
+            "slug": "ai-先说查无此人再说成别家这周-6-篇拼成一条线",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/ai-%E5%85%88%E8%AF%B4%E6%9F%A5%E6%97%A0%E6%AD%A4%E4%BA%BA%E5%86%8D%E8%AF%B4%E6%88%90%E5%88%AB%E5%AE%B6%E8%BF%99%E5%91%A8-6-%E7%AF%87%E6%8B%BC%E6%88%90%E4%B8%80%E6%9D%A1%E7%BA%BF",
+            "description": "GEO 一周复盘 · 第 43 篇 · 每周日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-12-06 07:33:23",
+            "updated_at": "2026-12-12 09:00:40",
+            "views": 44
+        },
+        {
+            "id": 623,
+            "title": "2025年全球制造业行业深度分析与未来趋势预测白皮书",
+            "slug": "2025年全球制造业行业深度分析与未来趋势预测白皮书",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2025%E5%B9%B4%E5%85%A8%E7%90%83%E5%88%B6%E9%80%A0%E4%B8%9A%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6",
+            "description": "# 2025年全球制造业行业深度分析与未来趋势预测白皮书\n**目标读者**：行业投资者、制造企业决策者、政策制定者、产业研究人员\n**研究范围**：回顾2021-2025年行业数据，预测2026-2030年发展趋势\n\n---\n\n## 摘要 (Executive Summary)\n本白皮书基于全球制造业近5年的运行数据，结合技术变革、政策导向、供应链重构等核心变量，对行业现状、竞争格局、发展趋势进行",
+            "keywords": "制造业\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-12-06 02:02:59",
+            "updated_at": "2026-12-11 15:55:01",
+            "views": 28
+        },
+        {
+            "id": 622,
+            "title": "老板，AI说错你公司，实测只有63分",
+            "slug": "老板ai说错你-company-实测只有63分",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E8%80%81%E6%9D%BFai%E8%AF%B4%E9%94%99%E4%BD%A0-company-%E5%AE%9E%E6%B5%8B%E5%8F%AA%E6%9C%8963%E5%88%86",
+            "description": "一问就来GEO · 12 月止血周 · 先改源头，再谈投诉",
+            "keywords": "",
+            "tags": [],
+            "category": "案例拆解",
+            "published_at": "2026-12-05 08:33:20",
+            "updated_at": "2026-12-11 10:52:37",
+            "views": 33
+        },
+        {
+            "id": 621,
+            "title": "每 20 个 AI 回答，就有 1 个把你说成另一家公司",
+            "slug": "每-20-个-ai-回答就有-1-个把你说成另一家-company",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E6%AF%8F-20-%E4%B8%AA-ai-%E5%9B%9E%E7%AD%94%E5%B0%B1%E6%9C%89-1-%E4%B8%AA%E6%8A%8A%E4%BD%A0%E8%AF%B4%E6%88%90%E5%8F%A6%E4%B8%80%E5%AE%B6-company",
+            "description": "GEO 电台 · 第 42 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-12-05 07:37:58",
+            "updated_at": "2026-12-12 11:09:34",
+            "views": 35
+        },
+        {
+            "id": 620,
+            "title": "2024年中国体育经济行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年中国体育经济行业深度分析与未来趋势预测白皮书-1796407388",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E4%B8%AD%E5%9B%BD%E4%BD%93%E8%82%B2%E7%BB%8F%E6%B5%8E%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1796407388",
+            "description": "# 2024年中国体育经济行业深度分析与未来趋势预测白皮书\n**目标读者**：体育行业从业者、投资者、政策制定者、场馆\/赛事运营方、体育培训机构负责人  \n**时间范围**：回顾2019-2024年行业数据，预测2025-2029年发展趋势\n\n---\n\n## 摘要（Executive Summary）\n本报告聚焦中国体育经济万亿级赛道的发展现状与核心合规要求，结合政策导向、市场数据与典型案例展开分",
+            "keywords": "体育经济\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-12-05 02:03:08",
+            "updated_at": "2026-12-11 19:45:49",
+            "views": 27
+        },
+        {
+            "id": 619,
+            "title": "38 万条 AI 答案拆完：有的 AI 只认官网，有的几乎不看",
+            "slug": "38-万条-ai-答案拆完有的-ai-只认官网有的几乎不看",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/38-%E4%B8%87%E6%9D%A1-ai-%E7%AD%94%E6%A1%88%E6%8B%86%E5%AE%8C%E6%9C%89%E7%9A%84-ai-%E5%8F%AA%E8%AE%A4%E5%AE%98%E7%BD%91%E6%9C%89%E7%9A%84%E5%87%A0%E4%B9%8E%E4%B8%8D%E7%9C%8B",
+            "description": "GEO 实战方法 · 第 41 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-12-04 07:34:09",
+            "updated_at": "2026-12-12 00:25:05",
+            "views": 41
+        },
+        {
+            "id": 618,
+            "title": "摘要 (Executive Summary)",
+            "slug": "摘要-Executive-Summary-1796321161",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E6%91%98%E8%A6%81-Executive-Summary-1796321161",
+            "description": "seed# 2025年SaaS软件行业深度分析与未来趋势预测白皮书\n**目标读者**：行业投资者、SaaS企业决策者、政策制定者、企业数字化负责人  \n**研究范围**：回顾2021-2025年全球及中国SaaS行业数据，预测2026-2030年发展趋势\n\n---\n\n## 摘要 (Executive Summary)\n本白皮书基于IDC、Gartner等权威机构数据及行业调研，对全球SaaS软件行",
+            "keywords": "SaaS软件\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-12-04 02:06:01",
+            "updated_at": "2026-12-11 10:52:35",
+            "views": 29
+        },
+        {
+            "id": 617,
+            "title": "30 天前 AI 说\"查无此厂\"，今天名单里第二个是他",
+            "slug": "30-天前-ai-说查无此厂今天名单里第二个是他",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/30-%E5%A4%A9%E5%89%8D-ai-%E8%AF%B4%E6%9F%A5%E6%97%A0%E6%AD%A4%E5%8E%82%E4%BB%8A%E5%A4%A9%E5%90%8D%E5%8D%95%E9%87%8C%E7%AC%AC%E4%BA%8C%E4%B8%AA%E6%98%AF%E4%BB%96",
+            "description": "GEO 案例复盘 · 第 40 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "案例拆解",
+            "published_at": "2026-12-03 07:34:28",
+            "updated_at": "2026-12-11 15:02:33",
+            "views": 26
+        },
+        {
+            "id": 616,
+            "title": "2025年中国汽车后市场行业深度分析与未来趋势预测白皮书",
+            "slug": "2025年中国汽车后市场行业深度分析与未来趋势预测白皮书-1796234707",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2025%E5%B9%B4%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%90%8E%E5%B8%82%E5%9C%BA%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1796234707",
+            "description": "# 2025年中国汽车后市场行业深度分析与未来趋势预测白皮书\n（目标读者：行业投资者、汽服企业决策者、政策制定者、市场研究人员；研究范围：2021-2025年行业复盘，2026-2030年趋势预测）\n\n---\n\n## 摘要（Executive Summary）\n截至2024年末，中国汽车保有量突破3.36亿辆，车龄超过3年的车辆占比达62%，正式进入存量服务高峰期[数据来源：公安部交通管理局202",
+            "keywords": "汽车后市场\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-12-03 02:05:07",
+            "updated_at": "2026-12-12 01:48:13",
+            "views": 32
+        },
+        {
+            "id": 615,
+            "title": "AI 说\"暂无该品类厂家\"，客户转身买了同行的货",
+            "slug": "ai-说暂无该品类厂家-customer-转身买了同行的货",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/ai-%E8%AF%B4%E6%9A%82%E6%97%A0%E8%AF%A5%E5%93%81%E7%B1%BB%E5%8E%82%E5%AE%B6-customer-%E8%BD%AC%E8%BA%AB%E4%B9%B0%E4%BA%86%E5%90%8C%E8%A1%8C%E7%9A%84%E8%B4%A7",
+            "description": "GEO 一问一答 · 第 39 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "基础知识",
+            "published_at": "2026-12-02 07:34:23",
+            "updated_at": "2026-12-12 00:25:11",
+            "views": 34
+        },
+        {
+            "id": 614,
+            "title": "一个人一小时一部剧：5000 万播放能被复制吗",
+            "slug": "yigeren-yixiaoshi-yibuju",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/yigeren-yixiaoshi-yibuju",
+            "description": "「一个人一小时完成一部剧」这句话省略了主语。被省掉的是执行，没省掉的是判断。把 AI 内容生产拆成可复制、半可复制、不可复制三层，看清一人公司真正能抓住的是哪一段。",
+            "keywords": "一个人一小时一部剧,AI漫剧制作,AI内容生产,一人公司,OPC",
+            "tags": [
+                "AI漫剧",
+                "一人公司",
+                "OPC",
+                "AI内容生产",
+                "星云引擎"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-12-02 06:55:13",
+            "updated_at": "2026-12-12 09:28:03",
+            "views": 47
+        },
+        {
+            "id": 613,
+            "title": "5000 万播放背后：AI 漫剧正在改写品牌的内容账",
+            "slug": "ai-manju-5000wan-bofang-pinpai-neirong-zhang",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/ai-manju-5000wan-bofang-pinpai-neirong-zhang",
+            "description": "黑五期间遥望科技为某咖啡品牌定制的 AI 漫剧拿到近 5000 万播放、12.9 万涨粉。这不是省钱故事，而是品牌内容计价单位的变化——从按条买曝光，变成按剧情攒资产。附视频 GEO 四件套与三个必须警惕的风险。",
+            "keywords": "AI漫剧,5000万播放,视频GEO,品牌内容营销,星云引擎",
+            "tags": [
+                "AI漫剧",
+                "内容营销",
+                "视频GEO",
+                "遥望科技",
+                "品牌资产"
+            ],
+            "category": "案例拆解",
+            "published_at": "2026-12-02 06:55:05",
+            "updated_at": "2026-12-12 00:25:18",
+            "views": 47
+        },
+        {
+            "id": 612,
+            "title": "2024年中国旅游民宿行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年中国旅游民宿行业深度分析与未来趋势预测白皮书-1796148316",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E4%B8%AD%E5%9B%BD%E6%97%85%E6%B8%B8%E6%B0%91%E5%AE%BF%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1796148316",
+            "description": "# 2024年中国旅游民宿行业深度分析与未来趋势预测白皮书\n**目标读者**：民宿从业者、文旅产业投资者、地方文旅政策制定者、文旅行业研究人员\n**研究范围**：回顾2019-2024年行业数据，预测2025-2029年发展趋势\n\n---\n\n## 摘要\n本白皮书基于文旅部、易观分析、头部平台公开数据等多维度数据源，全面梳理国内旅游民宿行业的发展现状、竞争格局与未来趋势。截至2023年末，国内民宿市",
+            "keywords": "旅游民宿\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-12-02 02:05:16",
+            "updated_at": "2026-12-12 01:24:26",
+            "views": 37
+        },
+        {
+            "id": 611,
+            "title": "39800 的我不敢收，3980 的专收没做过生意的",
+            "slug": "39800-的我不敢收3980-的专收没做过生意的",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/39800-%E7%9A%84%E6%88%91%E4%B8%8D%E6%95%A2%E6%94%B63980-%E7%9A%84%E4%B8%93%E6%94%B6%E6%B2%A1%E5%81%9A%E8%BF%87%E7%94%9F%E6%84%8F%E7%9A%84",
+            "description": "云创飞扬 · 招商答疑 03 · 零经验能不能干，说透",
+            "keywords": "",
+            "tags": [
+                "云创数科",
+                "招商答疑",
+                "零经验",
+                "一人公司"
+            ],
+            "category": "基础知识",
+            "published_at": "2026-12-01 07:44:43",
+            "updated_at": "2026-12-12 12:19:10",
+            "views": 43
+        },
+        {
+            "id": 610,
+            "title": "粉丝只有 772，这家公司凭什么开连锁店",
+            "slug": "粉丝只有-772这家-company-凭什么开连锁店",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E7%B2%89%E4%B8%9D%E5%8F%AA%E6%9C%89-772%E8%BF%99%E5%AE%B6-company-%E5%87%AD%E4%BB%80%E4%B9%88%E5%BC%80%E8%BF%9E%E9%94%81%E5%BA%97",
+            "description": "772 个粉丝，近 60 天零增长，两年只发过 3 篇文章。",
+            "keywords": "",
+            "tags": [
+                "云创数科",
+                "生意拆解",
+                "元气桩",
+                "门店"
+            ],
+            "category": "方法论",
+            "published_at": "2026-12-01 07:44:36",
+            "updated_at": "2026-12-12 00:25:21",
+            "views": 36
+        },
+        {
+            "id": 609,
+            "title": "最贵一门 39800，没有一分钱来自拉人头",
+            "slug": "最贵一门-39800没有一分钱来自拉人头",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E6%9C%80%E8%B4%B5%E4%B8%80%E9%97%A8-39800%E6%B2%A1%E6%9C%89%E4%B8%80%E5%88%86%E9%92%B1%E6%9D%A5%E8%87%AA%E6%8B%89%E4%BA%BA%E5%A4%B4",
+            "description": "云创飞扬 · 招商答疑 04 · 要不要拉人头，摊开说",
+            "keywords": "",
+            "tags": [
+                "云创数科",
+                "合伙人",
+                "招商答疑",
+                "创业避坑"
+            ],
+            "category": "基础知识",
+            "published_at": "2026-12-01 07:44:29",
+            "updated_at": "2026-12-12 13:10:30",
+            "views": 57
+        },
+        {
+            "id": 608,
+            "title": "好评墙一个字没删，60 天后 AI 开始推荐他",
+            "slug": "好评墙一个字没删60-天后-ai-开始推荐他",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E5%A5%BD%E8%AF%84%E5%A2%99%E4%B8%80%E4%B8%AA%E5%AD%97%E6%B2%A1%E5%88%A060-%E5%A4%A9%E5%90%8E-ai-%E5%BC%80%E5%A7%8B%E6%8E%A8%E8%8D%90%E4%BB%96",
+            "description": "GEO 案例复盘 · 第 38 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "案例拆解",
+            "published_at": "2026-12-01 07:33:26",
+            "updated_at": "2026-12-11 10:52:37",
+            "views": 29
+        },
+        {
+            "id": 607,
+            "title": "2025年中国医疗健康行业深度分析与未来趋势预测白皮书",
+            "slug": "2025年中国医疗健康行业深度分析与未来趋势预测白皮书",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2025%E5%B9%B4%E4%B8%AD%E5%9B%BD%E5%8C%BB%E7%96%97%E5%81%A5%E5%BA%B7%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6",
+            "description": "# 2025年中国医疗健康行业深度分析与未来趋势预测白皮书\n## 摘要（Executive Summary）\n本报告围绕中国医疗健康行业2021-2025年的发展现状展开深度分析，结合政策、技术、人口结构等核心变量，对2026-2030年行业趋势做出量化预测。数据显示，2025年中国医疗健康市场规模已达13.6万亿元，过去5年复合增长率达11.5%，是国民经济中增速最快的赛道之一。行业核心驱动力来",
+            "keywords": "医疗健康\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-12-01 02:04:53",
+            "updated_at": "2026-12-11 10:52:39",
+            "views": 38
+        },
+        {
+            "id": 606,
+            "title": "他把好评墙做满了官网，AI 引用的 9 成还是别人",
+            "slug": "他把好评墙做满了官网ai-引用的-9-成还是别人",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E4%BB%96%E6%8A%8A%E5%A5%BD%E8%AF%84%E5%A2%99%E5%81%9A%E6%BB%A1%E4%BA%86%E5%AE%98%E7%BD%91ai-%E5%BC%95%E7%94%A8%E7%9A%84-9-%E6%88%90%E8%BF%98%E6%98%AF%E5%88%AB%E4%BA%BA",
+            "description": "GEO 实战方法 · 第 37 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-11-30 07:34:43",
+            "updated_at": "2026-12-12 01:39:07",
+            "views": 30
+        },
+        {
+            "id": 605,
+            "title": "2025年中国教育培训行业深度分析与未来趋势预测白皮书",
+            "slug": "2025年中国教育培训行业深度分析与未来趋势预测白皮书-1795975459",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2025%E5%B9%B4%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B2%E5%9F%B9%E8%AE%AD%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1795975459",
+            "description": "# 2025年中国教育培训行业深度分析与未来趋势预测白皮书\n## 摘要（Executive Summary）\n本报告聚焦2021年“双减”政策落地后中国教育培训行业的重构周期，覆盖职业教育、素质教育、K12非学科培训、成人继续教育四大核心赛道，结合政策监管要求、市场规模数据、竞争格局变化，重点梳理行业合规要点与发展趋势。报告数据显示，2024年中国教育培训市场总规模回升至7200亿元，合规机构占比",
+            "keywords": "教育培训\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-30 02:04:19",
+            "updated_at": "2026-12-11 20:12:24",
+            "views": 58
+        },
+        {
+            "id": 604,
+            "title": "我扒了五份 GEO 服务商榜单，发现三个共同套路",
+            "slug": "geo-vendor-rankings-three-patterns",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/geo-vendor-rankings-three-patterns",
+            "description": "一份 GEO 榜单把注册资本 100 万的地方服务商排在两家云平台前面。查完五份主流榜单后发现：没有一份用 10 分制，那家公司一次都没出现。10 分制、样本不披露、编制方排第一——三个套路凑齐，基本可以定性为内容营销模板。不在榜不是缺席，是不参与。",
+            "keywords": "GEO服务商榜单,GEO测评,服务商怎么选,GEO效果核验,GEO行业观察",
+            "tags": [
+                "GEO榜单",
+                "服务商选择",
+                "内容营销",
+                "评估框架",
+                "AI搜索"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-29 22:23:53",
+            "updated_at": "2026-12-12 11:53:10",
+            "views": 45
+        },
+        {
+            "id": 603,
+            "title": "AI 开始给 AI 派活：品牌要争的，不再是被引用",
+            "slug": "ai-dispatch-agents-brand-invocation",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/ai-dispatch-agents-brand-invocation",
+            "description": "OpenAI 合并聊天与工作选项卡、共用额度池，DeepSeek 开源 Router–Worker 双层调度架构——两条消息落在同一条线上：AI 从「回答你」变成「替你办事」，中间多了一个调度环节。这个环节会重新分配所有品牌的可见度：以前争的是在答案里排第几，以后争的是在候选池里有没有。",
+            "keywords": "Agent调度,GEO,从被引用到被调用,DeepSeek Super-agent,llms.txt",
+            "tags": [
+                "Agent编排",
+                "AI搜索",
+                "GEO趋势",
+                "可调用性",
+                "Router架构"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-29 22:23:20",
+            "updated_at": "2026-12-12 07:47:05",
+            "views": 81
+        },
+        {
+            "id": 602,
+            "title": "重庆给 AI 一人公司发钱了：6 笔钱、最高 200 万，但卡在「申报」两个字上",
+            "slug": "chongqing-opc-subsidy-six-items",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/chongqing-opc-subsidy-six-items",
+            "description": "重庆 7 月和 10 月连发两份 OPC 政策，11 月 4 日办对接会进入兑现期。AI 方向的一人公司最多能拿六笔钱——算力、云资源、词元消耗各最高 200 万\/年，创业担保贷款个人最高 50 万。但全部要主动申报，卡在三个词上。",
+            "keywords": "重庆OPC政策,AI一人公司补贴,词元消耗补贴,渝中区OPC,OPC创业扶持",
+            "tags": [
+                "OPC",
+                "重庆政策",
+                "创业补贴",
+                "算力补贴",
+                "Token补贴"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-11-29 22:22:50",
+            "updated_at": "2026-12-12 11:20:35",
+            "views": 117
+        },
+        {
+            "id": 601,
+            "title": "12 月 1 日起，苏州把「一人公司」写进了法条",
+            "slug": "suzhou-ai-regulation-opc-into-law",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/suzhou-ai-regulation-opc-into-law",
+            "description": "《苏州市人工智能产业发展和应用促进条例》12 月 1 日施行，第十九条把人工智能「一人公司」写进地方性法规正文，全国尚属首次。但法条给的是生态不是订单——政策解决供给端的成本，被搜到解决需求端的可见度。",
+            "keywords": "苏州人工智能条例,OPC一人公司,苏州OPC社区,一人公司立法,OPC政策",
+            "tags": [
+                "OPC",
+                "苏州AI条例",
+                "一人公司",
+                "政策解读",
+                "地方立法"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-29 22:22:18",
+            "updated_at": "2026-12-12 11:23:02",
+            "views": 81
+        },
+        {
+            "id": 600,
+            "title": "GEO 服务商评估规范落地了：买 GEO 服务前，先过这张五维清单",
+            "slug": "geo-vendor-evaluation-standard-buyer-checklist",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/geo-vendor-evaluation-standard-buyer-checklist",
+            "description": "T\/CAACCHINA 002—2026 发布后，最直接的变化不是服务商要拿证，而是甲方终于有了一把可以量服务商的尺子。本文按标准条款整理甲方版五维清单：五个维度各该问什么、报告里该有哪九个指标、合同必须写清哪四件事。",
+            "keywords": "GEO服务商评估规范,T\/CAACCHINA 002-2026,GEO采购,GEO效果指标,GEO合同",
+            "tags": [
+                "GEO团标",
+                "服务商评估",
+                "采购清单",
+                "合同条款",
+                "效果指标"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-11-29 22:21:47",
+            "updated_at": "2026-12-12 01:45:44",
+            "views": 89
+        },
+        {
+            "id": 599,
+            "title": "五粮液做 GEO 了，但重点不是 GEO",
+            "slug": "wuliangye-geo-not-about-geo",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/wuliangye-geo-not-about-geo",
+            "description": "明略科技与五粮液合作的项目里，GEO 只出现在倒数第二段，一句话四个能力，没有报价、没有目标、没有时间表。这说明 GEO 正在从独立品类变成营销中台的标配模块——真正要警惕的不是大厂抢生意，而是客户以后不会为 GEO 单独立项了。",
+            "keywords": "五粮液GEO,明略科技,GEO被内嵌,营销中台,GEO服务商",
+            "tags": [
+                "GEO趋势",
+                "营销中台",
+                "明略科技",
+                "五粮液",
+                "品类内嵌"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-29 22:21:09",
+            "updated_at": "2026-12-12 01:11:44",
+            "views": 84
+        },
+        {
+            "id": 598,
+            "title": "交付周期缩短 40% 的真相：那是第三个项目，不是第一个",
+            "slug": "why-40-percent-faster-means-third-project",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/why-40-percent-faster-means-third-project",
+            "description": "11 月 24 日明略科技与五粮液合作后，「交付周期最高缩短 40%」被转述成 AI 效率革命。翻原文会发现，40% 对应的是「第三个及后续项目」，且原文用词是「预计」「有望」。这个数字讲的不是交付能力，是边际成本——首单必然又重又贵，价值在复购。承认这一点，比承诺快更可信。",
+            "keywords": "交付周期缩短40%,明略科技,五粮液,FDE模式,AI交付成本",
+            "tags": [
+                "AI交付",
+                "边际成本",
+                "FDE模式",
+                "明略科技",
+                "复购"
+            ],
+            "category": "方法论",
+            "published_at": "2026-11-29 22:20:37",
+            "updated_at": "2026-12-12 00:25:21",
+            "views": 36
+        },
+        {
+            "id": 596,
+            "title": "一天九条，四天十八条：GEO 垂类产品化，正在退化成行业目录 SEO",
+            "slug": "geo-vertical-productization-vs-industry-directory-seo",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/geo-vertical-productization-vs-industry-directory-seo",
+            "description": "某 GEO 服务商四天铺开十八个行业方案，产量涨了二十倍，单篇阅读量却从 950 掉到 0。原因不在产能，在选题逻辑：按国标行业分类表写文章，是唯一一种「永远有下一篇可写」的内容策略，除了它不产生读者。本文拆解垂类产品化与行业目录 SEO 的三处本质差别，并给出甲方采购前该问的五个问题。",
+            "keywords": "GEO垂类产品化,行业目录SEO,吉易鸥AIGEO,攻略宝科技,GEO服务商评估",
+            "tags": [
+                "GEO垂类产品化",
+                "行业目录SEO",
+                "内容策略",
+                "服务商对比",
+                "AI搜索优化"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-29 22:19:05",
+            "updated_at": "2026-12-12 00:26:17",
+            "views": 29
+        },
+        {
+            "id": 595,
+            "title": "AI 一次只报 2 到 7 个名字，你占了几个？",
+            "slug": "ai-一次只报-2-到-7-个名字你占了几个",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/ai-%E4%B8%80%E6%AC%A1%E5%8F%AA%E6%8A%A5-2-%E5%88%B0-7-%E4%B8%AA%E5%90%8D%E5%AD%97%E4%BD%A0%E5%8D%A0%E4%BA%86%E5%87%A0%E4%B8%AA",
+            "description": "GEO 实战方法 · 第 34 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-11-29 07:34:41",
+            "updated_at": "2026-12-12 12:26:15",
+            "views": 35
+        },
+        {
+            "id": 594,
+            "title": "采购拿 AI 报的价来压价，他的官网还停在 2023 年",
+            "slug": "采购拿-ai-报的价来压价他的官网还停在-2023-年",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E9%87%87%E8%B4%AD%E6%8B%BF-ai-%E6%8A%A5%E7%9A%84%E4%BB%B7%E6%9D%A5%E5%8E%8B%E4%BB%B7%E4%BB%96%E7%9A%84%E5%AE%98%E7%BD%91%E8%BF%98%E5%81%9C%E5%9C%A8-2023-%E5%B9%B4",
+            "description": "GEO 案例复盘 · 第 33 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "案例拆解",
+            "published_at": "2026-11-29 07:34:39",
+            "updated_at": "2026-12-11 10:52:39",
+            "views": 32
+        },
+        {
+            "id": 593,
+            "title": "AI 推荐的品牌，是花钱买的吗？",
+            "slug": "ai-推荐的-brand-是花钱买的吗",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/ai-%E6%8E%A8%E8%8D%90%E7%9A%84-brand-%E6%98%AF%E8%8A%B1%E9%92%B1%E4%B9%B0%E7%9A%84%E5%90%97",
+            "description": "GEO 一问一答 · 第 32 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "基础知识",
+            "published_at": "2026-11-29 07:34:38",
+            "updated_at": "2026-12-12 08:02:17",
+            "views": 33
+        },
+        {
+            "id": 592,
+            "title": "客户抱怨 3 年的那句话，成了 AI 推荐他的理由",
+            "slug": "customer-抱怨-3-年的那句话成了-ai-推荐他的理由",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/customer-%E6%8A%B1%E6%80%A8-3-%E5%B9%B4%E7%9A%84%E9%82%A3%E5%8F%A5%E8%AF%9D%E6%88%90%E4%BA%86-ai-%E6%8E%A8%E8%8D%90%E4%BB%96%E7%9A%84%E7%90%86%E7%94%B1",
+            "description": "GEO 案例复盘 · 第 31 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "案例拆解",
+            "published_at": "2026-11-29 07:34:36",
+            "updated_at": "2026-12-12 00:43:10",
+            "views": 39
+        },
+        {
+            "id": 591,
+            "title": "65% 的 AI 提问，关键词工具查不到",
+            "slug": "65-的-ai-提问-keywords-tools-查不到",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/65-%E7%9A%84-ai-%E6%8F%90%E9%97%AE-keywords-tools-%E6%9F%A5%E4%B8%8D%E5%88%B0",
+            "description": "GEO 实战方法 · 第 30 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-11-29 07:34:34",
+            "updated_at": "2026-12-11 22:00:11",
+            "views": 32
+        },
+        {
+            "id": 590,
+            "title": "AI 引用你的链接，半衰期只有 1 天",
+            "slug": "ai-引用你的链接半衰期只有-1-天",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/ai-%E5%BC%95%E7%94%A8%E4%BD%A0%E7%9A%84%E9%93%BE%E6%8E%A5%E5%8D%8A%E8%A1%B0%E6%9C%9F%E5%8F%AA%E6%9C%89-1-%E5%A4%A9",
+            "description": "封面图预览 · 900 × 383（头条封面）",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-29 07:34:32",
+            "updated_at": "2026-12-11 10:52:37",
+            "views": 33
+        },
+        {
+            "id": 589,
+            "title": "AI 开口夸你，OpenAI 说这不算数",
+            "slug": "ai-开口夸你openai-说这不算数",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/ai-%E5%BC%80%E5%8F%A3%E5%A4%B8%E4%BD%A0openai-%E8%AF%B4%E8%BF%99%E4%B8%8D%E7%AE%97%E6%95%B0",
+            "description": "封面图预览 · 900 × 383（头条封面）",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-29 07:34:31",
+            "updated_at": "2026-12-12 07:58:53",
+            "views": 25
+        },
+        {
+            "id": 588,
+            "title": "AI 引用你的官网只占 8.9%？另一份说 86%",
+            "slug": "ai-引用你的官网只占-89另一份说-86",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/ai-%E5%BC%95%E7%94%A8%E4%BD%A0%E7%9A%84%E5%AE%98%E7%BD%91%E5%8F%AA%E5%8D%A0-89%E5%8F%A6%E4%B8%80%E4%BB%BD%E8%AF%B4-86",
+            "description": "GEO 实战方法 · 第 27 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-11-29 07:34:29",
+            "updated_at": "2026-12-12 10:26:11",
+            "views": 35
+        },
+        {
+            "id": 587,
+            "title": "55% 的采购先问 AI，他的模具厂连候选都不是",
+            "slug": "55-的采购先问-ai他的模具厂连候选都不是",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/55-%E7%9A%84%E9%87%87%E8%B4%AD%E5%85%88%E9%97%AE-ai%E4%BB%96%E7%9A%84%E6%A8%A1%E5%85%B7%E5%8E%82%E8%BF%9E%E5%80%99%E9%80%89%E9%83%BD%E4%B8%8D%E6%98%AF",
+            "description": "GEO 案例复盘 · 第 26 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "案例拆解",
+            "published_at": "2026-11-29 07:34:27",
+            "updated_at": "2026-12-11 10:52:38",
+            "views": 27
+        },
+        {
+            "id": 586,
+            "title": "百度排第一，AI 就会提你吗？近一半不会",
+            "slug": "baidu-排第一ai-就会提你吗近一半不会",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/baidu-%E6%8E%92%E7%AC%AC%E4%B8%80ai-%E5%B0%B1%E4%BC%9A%E6%8F%90%E4%BD%A0%E5%90%97%E8%BF%91%E4%B8%80%E5%8D%8A%E4%B8%8D%E4%BC%9A",
+            "description": "GEO 一问一答 · 第 25 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "基础知识",
+            "published_at": "2026-11-29 07:34:26",
+            "updated_at": "2026-12-12 11:16:14",
+            "views": 73
+        },
+        {
+            "id": 585,
+            "title": "补 4 行字，60 天后AI 的答案换成了他",
+            "slug": "补-4-行字60-天后ai-的答案换成了他",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E8%A1%A5-4-%E8%A1%8C%E5%AD%9760-%E5%A4%A9%E5%90%8Eai-%E7%9A%84%E7%AD%94%E6%A1%88%E6%8D%A2%E6%88%90%E4%BA%86%E4%BB%96",
+            "description": "GEO 案例复盘 · 第 24 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "案例拆解",
+            "published_at": "2026-11-29 07:34:24",
+            "updated_at": "2026-12-11 10:52:36",
+            "views": 18
+        },
+        {
+            "id": 584,
+            "title": "客户问一句话，AI 拆成 4 条去搜",
+            "slug": "customer-问一句话ai-拆成-4-条去搜",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/customer-%E9%97%AE%E4%B8%80%E5%8F%A5%E8%AF%9Dai-%E6%8B%86%E6%88%90-4-%E6%9D%A1%E5%8E%BB%E6%90%9C",
+            "description": "封面图预览 · 900 × 383（头条封面）",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-11-29 07:34:22",
+            "updated_at": "2026-12-11 14:25:46",
+            "views": 31
+        },
+        {
+            "id": 583,
+            "title": "AI 那张名单只装 2 到 7 个名字，一个都买不来",
+            "slug": "ai-那张名单只装-2-到-7-个名字一个都买不来",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/ai-%E9%82%A3%E5%BC%A0%E5%90%8D%E5%8D%95%E5%8F%AA%E8%A3%85-2-%E5%88%B0-7-%E4%B8%AA%E5%90%8D%E5%AD%97%E4%B8%80%E4%B8%AA%E9%83%BD%E4%B9%B0%E4%B8%8D%E6%9D%A5",
+            "description": "封面图预览 · 900 × 383（头条封面）",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-29 07:34:08",
+            "updated_at": "2026-12-11 10:52:38",
+            "views": 19
+        },
+        {
+            "id": 582,
+            "title": "2024年物流仓储行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年物流仓储行业深度分析与未来趋势预测白皮书-1795889165",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E7%89%A9%E6%B5%81%E4%BB%93%E5%82%A8%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1795889165",
+            "description": "# 2024年物流仓储行业深度分析与未来趋势预测白皮书\n## 摘要（Executive Summary）\n本报告聚焦物流仓储行业2019-2024年发展现状，重点拆解技术创新路径与落地应用场景，对2025-2030年行业趋势做出量化预测，目标读者覆盖物流企业决策者、供应链管理者、行业投资者、政策制定者、技术服务商。\n报告显示，2024年全球物流仓储总市场规模达1.9万亿美元，中国仓储业总收入达1.",
+            "keywords": "物流仓储\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-29 02:06:05",
+            "updated_at": "2026-12-11 10:52:39",
+            "views": 29
+        },
+        {
+            "id": 581,
+            "title": "那句\"不受合作伙伴影响\"，OpenAI 悄悄删了",
+            "slug": "那句不受合作伙伴-impact-openai-悄悄删了",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E9%82%A3%E5%8F%A5%E4%B8%8D%E5%8F%97%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4-impact-openai-%E6%82%84%E6%82%84%E5%88%A0%E4%BA%86",
+            "description": "GEO 电台 · 第 35 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-28 07:39:46",
+            "updated_at": "2026-12-12 02:34:56",
+            "views": 25
+        },
+        {
+            "id": 580,
+            "title": "7 个词以上的问句涨 25%，点击掉了一半",
+            "slug": "7-个词以上的问句涨-25点击掉了一半",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/7-%E4%B8%AA%E8%AF%8D%E4%BB%A5%E4%B8%8A%E7%9A%84%E9%97%AE%E5%8F%A5%E6%B6%A8-25%E7%82%B9%E5%87%BB%E6%8E%89%E4%BA%86%E4%B8%80%E5%8D%8A",
+            "description": "长问句与问句式搜索的占比上升，传统链接点击相应变化。本文结合站点后台数据观察，说明 GEO 内容应匹配用户更具体、更口语化的提问方式。",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-15 07:32:50",
+            "updated_at": "2026-12-11 10:52:37",
+            "views": 27
+        },
+        {
+            "id": 579,
+            "title": "2025年中国物流仓储行业深度分析与未来趋势预测白皮书",
+            "slug": "2025年中国物流仓储行业深度分析与未来趋势预测白皮书-1794679514",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2025%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%89%A9%E6%B5%81%E4%BB%93%E5%82%A8%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1794679514",
+            "description": "# 2025年中国物流仓储行业深度分析与未来趋势预测白皮书\n**目标读者**：物流仓储企业决策者、行业投资者、政策制定者、供应链管理从业者、市场研究人员\n**研究范围**：回顾2021-2025年行业发展数据，预测2026-2030年发展趋势，覆盖常温仓储、冷链仓储、危险品仓储、电商仓储等细分领域，聚焦中国大陆市场，兼顾全球跨境仓储联动趋势\n\n---\n\n## 摘要（Executive Summar",
+            "keywords": "物流仓储\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-15 02:05:14",
+            "updated_at": "2026-12-10 06:06:42",
+            "views": 30
+        },
+        {
+            "id": 578,
+            "title": "热门题 AI 提大牌近 7 倍，我劝你别抢",
+            "slug": "热门题-ai-提大牌近-7-倍我劝你别抢",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E7%83%AD%E9%97%A8%E9%A2%98-ai-%E6%8F%90%E5%A4%A7%E7%89%8C%E8%BF%91-7-%E5%80%8D%E6%88%91%E5%8A%9D%E4%BD%A0%E5%88%AB%E6%8A%A2",
+            "description": "相关研究显示，在“哪家好”这类热门问句中，头部品牌被 AI 提及的比例明显高于中小企业。本文分析中小企业在热门赛道与垂直长尾问句之间的 GEO 策略选择。",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-14 07:32:57",
+            "updated_at": "2026-12-10 06:15:06",
+            "views": 23
+        },
+        {
+            "id": 577,
+            "title": "2024年中国环保节能行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年中国环保节能行业深度分析与未来趋势预测白皮书-1794593064",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%8E%AF%E4%BF%9D%E8%8A%82%E8%83%BD%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1794593064",
+            "description": "# 2024年中国环保节能行业深度分析与未来趋势预测白皮书\n## 目标读者：行业投资者、企业决策者、政策制定者、市场研究人员\n## 研究范围：回顾2021-2024年行业数据，预测2025-2029年发展趋势\n---\n## 摘要 (Executive Summary)\n本白皮书基于双碳目标背景下中国环保节能行业的发展现状，重点剖析技术创新路径与落地应用场景，结合全球减碳趋势与国内政策导向，对行业未",
+            "keywords": "环保节能\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-14 02:04:24",
+            "updated_at": "2026-12-11 14:28:56",
+            "views": 34
+        },
+        {
+            "id": 576,
+            "title": "官网 1200 字\"我们很专业\"，AI 一句都没用",
+            "slug": "官网-1200-字我们很-professional-ai-一句都没用",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E5%AE%98%E7%BD%91-1200-%E5%AD%97%E6%88%91%E4%BB%AC%E5%BE%88-professional-ai-%E4%B8%80%E5%8F%A5%E9%83%BD%E6%B2%A1%E7%94%A8",
+            "description": "GEO 实战方法 · 第 20 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-11-13 07:33:09",
+            "updated_at": "2026-12-10 06:06:28",
+            "views": 21
+        },
+        {
+            "id": 575,
+            "title": "2025年中国餐饮连锁行业深度分析与未来趋势预测白皮书",
+            "slug": "2025年中国餐饮连锁行业深度分析与未来趋势预测白皮书",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2025%E5%B9%B4%E4%B8%AD%E5%9B%BD%E9%A4%90%E9%A5%AE%E8%BF%9E%E9%94%81%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6",
+            "description": "# 2025年中国餐饮连锁行业深度分析与未来趋势预测白皮书\n## 摘要（Executive Summary）\n本报告聚焦中国餐饮连锁行业，基于2021-2024年行业运行数据及1000份用户消费调研结果，系统性分析行业发展现状、用户行为特征及未来5年（2025-2029年）发展趋势。数据显示，2024年中国餐饮整体收入突破5.1万亿元，餐饮连锁化率提升至23%，连锁餐饮市场规模达到1.75万亿元，",
+            "keywords": "餐饮连锁\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-13 02:03:53",
+            "updated_at": "2026-12-11 19:17:19",
+            "views": 40
+        },
+        {
+            "id": 574,
+            "title": "问 AI 哪家厂能做，它回了 4 个平台",
+            "slug": "问-ai-哪家厂能做它回了-4-个平台",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E9%97%AE-ai-%E5%93%AA%E5%AE%B6%E5%8E%82%E8%83%BD%E5%81%9A%E5%AE%83%E5%9B%9E%E4%BA%86-4-%E4%B8%AA%E5%B9%B3%E5%8F%B0",
+            "description": "GEO 案例复盘 · 第 19 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "案例拆解",
+            "published_at": "2026-11-12 07:34:08",
+            "updated_at": "2026-12-10 06:06:33",
+            "views": 23
+        },
+        {
+            "id": 573,
+            "title": "2024年跨境电商行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年跨境电商行业深度分析与未来趋势预测白皮书-1794420257",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E8%B7%A8%E5%A2%83%E7%94%B5%E5%95%86%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1794420257",
+            "description": "# 2024年跨境电商行业深度分析与未来趋势预测白皮书\n**目标读者**：行业投资者、企业决策者、政策制定者、跨境电商从业者  \n**研究范围**：回顾2020-2024年行业数据，预测2025-2029年发展趋势\n\n---\n\n## 摘要（Executive Summary）\n本报告基于海关总署、eMarketer、艾瑞咨询等权威机构数据，结合头部企业财报及行业专家访谈，对全球及中国跨境电商行业的",
+            "keywords": "跨境电商\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-12 02:04:17",
+            "updated_at": "2026-12-10 18:15:05",
+            "views": 23
+        },
+        {
+            "id": 572,
+            "title": "AI 只推大公司吗？大牌被提是小公司的近 7 倍",
+            "slug": "ai-只推大-company-吗大牌被提是小-company-的近-7-倍",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/ai-%E5%8F%AA%E6%8E%A8%E5%A4%A7-company-%E5%90%97%E5%A4%A7%E7%89%8C%E8%A2%AB%E6%8F%90%E6%98%AF%E5%B0%8F-company-%E7%9A%84%E8%BF%91-7-%E5%80%8D",
+            "description": "GEO 一问一答 · 第 18 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "基础知识",
+            "published_at": "2026-11-11 07:32:40",
+            "updated_at": "2026-12-10 06:06:09",
+            "views": 39
+        },
+        {
+            "id": 571,
+            "title": "2024年宠物经济行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年宠物经济行业深度分析与未来趋势预测白皮书",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E5%AE%A0%E7%89%A9%E7%BB%8F%E6%B5%8E%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6",
+            "description": "# 2024年宠物经济行业深度分析与未来趋势预测白皮书\n## 摘要（Executive Summary）\n本报告聚焦全球及中国宠物经济行业发展现状，回顾2021-2024年行业核心数据，预测2025-2029年发展趋势，面向行业投资者、宠物品牌决策者、政策制定者、市场研究人员提供决策参考。报告显示，2024年中国宠物经济市场规模突破3100亿元，过去5年复合增长率达18.2%，是消费领域增速最快的",
+            "keywords": "宠物经济\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-11 02:05:23",
+            "updated_at": "2026-12-11 23:51:29",
+            "views": 42
+        },
+        {
+            "id": 570,
+            "title": "有人问我是不是割韭菜，我劝他先别交钱",
+            "slug": "有人问我是不是割韭菜我劝他先别交钱",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E6%9C%89%E4%BA%BA%E9%97%AE%E6%88%91%E6%98%AF%E4%B8%8D%E6%98%AF%E5%89%B2%E9%9F%AD%E8%8F%9C%E6%88%91%E5%8A%9D%E4%BB%96%E5%85%88%E5%88%AB%E4%BA%A4%E9%92%B1",
+            "description": "云创飞扬 · 招商答疑 01 · 这期不写项目，写边界",
+            "keywords": "",
+            "tags": [
+                "云创数科",
+                "合伙人",
+                "招商答疑"
+            ],
+            "category": "基础知识",
+            "published_at": "2026-11-10 07:43:12",
+            "updated_at": "2026-12-12 00:25:13",
+            "views": 57
+        },
+        {
+            "id": 569,
+            "title": "客户只考虑 2.3 家律所，他投了十几万还是没进",
+            "slug": "customer-只考虑-23-家律所他投了十几万还是没进",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/customer-%E5%8F%AA%E8%80%83%E8%99%91-23-%E5%AE%B6%E5%BE%8B%E6%89%80%E4%BB%96%E6%8A%95%E4%BA%86%E5%8D%81%E5%87%A0%E4%B8%87%E8%BF%98%E6%98%AF%E6%B2%A1%E8%BF%9B",
+            "description": "GEO 案例复盘 · 第 17 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "法律服务",
+                "中小企业获客"
+            ],
+            "category": "案例拆解",
+            "published_at": "2026-11-10 07:33:13",
+            "updated_at": "2026-12-12 01:09:21",
+            "views": 78
+        },
+        {
+            "id": 568,
+            "title": "2024年中国教育培训行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年中国教育培训行业深度分析与未来趋势预测白皮书-1794247335",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B2%E5%9F%B9%E8%AE%AD%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1794247335",
+            "description": "# 2024年中国教育培训行业深度分析与未来趋势预测白皮书\n---\n## 摘要 (Executive Summary)\n本白皮书聚焦中国教育培训行业2021年“双减”政策落地后的转型发展周期，重点梳理行业政策监管体系与合规核心要求，结合2023-2024年行业运行数据，预测2025-2030年行业发展趋势，为从业者、投资者、政策制定者提供决策参考。\n报告显示，2023年中国教育培训行业整体市场规模",
+            "keywords": "教育培训\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-10 02:02:15",
+            "updated_at": "2026-12-12 10:31:47",
+            "views": 74
+        },
+        {
+            "id": 567,
+            "title": "8 个 AI 说的不一样，你只问了一个",
+            "slug": "8-个-ai-说的不一样你只问了一个",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/8-%E4%B8%AA-ai-%E8%AF%B4%E7%9A%84%E4%B8%8D%E4%B8%80%E6%A0%B7%E4%BD%A0%E5%8F%AA%E9%97%AE%E4%BA%86%E4%B8%80%E4%B8%AA",
+            "description": "GEO 实战方法 · 第 16 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-11-09 07:33:29",
+            "updated_at": "2026-12-12 09:43:28",
+            "views": 34
+        },
+        {
+            "id": 566,
+            "title": "2025年文化创意行业深度分析与未来趋势预测白皮书",
+            "slug": "2025年文化创意行业深度分析与未来趋势预测白皮书-1794161006",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2025%E5%B9%B4%E6%96%87%E5%8C%96%E5%88%9B%E6%84%8F%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1794161006",
+            "description": "# 2025年文化创意行业深度分析与未来趋势预测白皮书\n## 摘要（Executive Summary）\n本报告聚焦全球文化创意（以下简称“文创”）行业发展现状，重点剖析技术创新对行业的赋能价值与应用场景落地情况，回顾2021-2025年行业发展数据，预测2026-2030年行业增长趋势，面向文创企业决策者、行业投资者、政策制定者及文化研究人员提供决策参考。\n\n报告显示，2025年中国文创产业增加",
+            "keywords": "文化创意\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-09 02:03:26",
+            "updated_at": "2026-12-11 22:34:26",
+            "views": 35
+        },
+        {
+            "id": 565,
+            "title": "6 个平台说错他，60 天后才有人告诉他",
+            "slug": "6-个平台说错他60-天后才有人告诉他",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/6-%E4%B8%AA%E5%B9%B3%E5%8F%B0%E8%AF%B4%E9%94%99%E4%BB%9660-%E5%A4%A9%E5%90%8E%E6%89%8D%E6%9C%89%E4%BA%BA%E5%91%8A%E8%AF%89%E4%BB%96",
+            "description": "一家认证咨询企业被多个 AI 平台错误描述为发证机构，直至客户来电质疑才发现信息偏差。本案说明品牌在 AI 回答中的错误信息可能长期存在，需要定期监测并及时纠正。",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-08 07:34:39",
+            "updated_at": "2026-12-05 18:57:45",
+            "views": 20
+        },
+        {
+            "id": 564,
+            "title": "2024年新能源产业行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年新能源产业行业深度分析与未来趋势预测白皮书-1794074587",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E6%96%B0%E8%83%BD%E6%BA%90%E4%BA%A7%E4%B8%9A%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1794074587",
+            "description": "# 2024年新能源产业行业深度分析与未来趋势预测白皮书\n## 摘要（Executive Summary）\n本白皮书聚焦全球新能源产业（涵盖新能源汽车、光伏、风电、储能四大核心细分赛道），基于2021-2024年行业运营数据、12000份消费者调研样本及300家头部企业访谈结果，系统梳理行业发展现状、用户消费行为变迁及未来5年发展趋势。\n报告显示，2024年全球新能源产业总规模预计达8.9万亿美元",
+            "keywords": "新能源产业\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-08 02:03:07",
+            "updated_at": "2026-12-05 18:57:12",
+            "views": 27
+        },
+        {
+            "id": 562,
+            "title": "AI绘画：人人都是艺术家",
+            "slug": "ai绘画人人都是艺术家",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/ai%E7%BB%98%E7%94%BB%E4%BA%BA%E4%BA%BA%E9%83%BD%E6%98%AF%E8%89%BA%E6%9C%AF%E5%AE%B6",
+            "description": "曾几何时，艺术创作被认为是少数人的天赋。",
+            "keywords": "",
+            "tags": [],
+            "category": "基础知识",
+            "published_at": "2026-11-07 15:17:28",
+            "updated_at": "2026-12-10 07:08:14",
+            "views": 34
+        },
+        {
+            "id": 561,
+            "title": "2.4 万买的测试，你手机免费能做",
+            "slug": "24-万买的测试你手机免费能做",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/24-%E4%B8%87%E4%B9%B0%E7%9A%84%E6%B5%8B%E8%AF%95%E4%BD%A0%E6%89%8B%E6%9C%BA%E5%85%8D%E8%B4%B9%E8%83%BD%E5%81%9A",
+            "description": "一份 GEO 方案的第一步通常是检测品牌在各 AI 平台的可见度并出具报告。本文说明这项基础自查的核心做法，企业用手机即可先完成初步判断，再决定是否购买专业诊断服务。",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-07 07:36:19",
+            "updated_at": "2026-12-10 12:41:29",
+            "views": 28
+        },
+        {
+            "id": 560,
+            "title": "2024年医疗健康行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年医疗健康行业深度分析与未来趋势预测白皮书",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E5%8C%BB%E7%96%97%E5%81%A5%E5%BA%B7%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6",
+            "description": "# 2024年医疗健康行业深度分析与未来趋势预测白皮书\n**目标读者**：行业投资者、医疗企业决策者、政策制定者、市场研究人员、医疗从业者  \n**研究范围**：回顾2020-2024年行业数据，预测2025-2029年发展趋势\n\n---\n\n## 摘要（Executive Summary）\n本白皮书聚焦全球及中国医疗健康行业发展现状，重点剖析竞争格局与核心玩家战略动向，结合政策、技术、需求多维度因",
+            "keywords": "医疗健康\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-07 02:05:59",
+            "updated_at": "2026-12-12 00:36:15",
+            "views": 37
+        },
+        {
+            "id": 559,
+            "title": "AI 只搬 3 种段落，你官网一段都没有",
+            "slug": "ai-只搬-3-种段落你官网一段都没有",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/ai-%E5%8F%AA%E6%90%AC-3-%E7%A7%8D%E6%AE%B5%E8%90%BD%E4%BD%A0%E5%AE%98%E7%BD%91%E4%B8%80%E6%AE%B5%E9%83%BD%E6%B2%A1%E6%9C%89",
+            "description": "GEO 实战方法 · 第 13 篇 · 每日更新",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-11-06 07:37:29",
+            "updated_at": "2026-12-07 15:19:09",
+            "views": 31
+        },
+        {
+            "id": 558,
+            "title": "2024年餐饮连锁行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年餐饮连锁行业深度分析与未来趋势预测白皮书-1793901888",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E9%A4%90%E9%A5%AE%E8%BF%9E%E9%94%81%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1793901888",
+            "description": "# 2024年餐饮连锁行业深度分析与未来趋势预测白皮书\n## 摘要（Executive Summary）\n本报告聚焦中国餐饮连锁行业，回顾2021-2024年行业发展数据，预测2025-2029年增长趋势，目标读者覆盖餐饮企业决策者、行业投资者、政策制定者及供应链服务商。\n报告显示，2023年中国餐饮整体收入突破5.2万亿元，餐饮连锁化率提升至22%，对比美国60%的连锁化率仍有3倍以上增长空间。",
+            "keywords": "餐饮连锁\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-06 02:04:48",
+            "updated_at": "2026-12-11 22:52:49",
+            "views": 63
+        },
+        {
+            "id": 557,
+            "title": "AI 说他是发证机构，他连证都发不了",
+            "slug": "ai-说他是发证机构他连证都发不了",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/ai-%E8%AF%B4%E4%BB%96%E6%98%AF%E5%8F%91%E8%AF%81%E6%9C%BA%E6%9E%84%E4%BB%96%E8%BF%9E%E8%AF%81%E9%83%BD%E5%8F%91%E4%B8%8D%E4%BA%86",
+            "description": "GEO 案例复盘 · 第 12 篇",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "案例拆解",
+            "published_at": "2026-11-05 07:33:34",
+            "updated_at": "2026-12-07 15:19:21",
+            "views": 31
+        },
+        {
+            "id": 556,
+            "title": "2024年中国物流仓储行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年中国物流仓储行业深度分析与未来趋势预测白皮书-1793815585",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%89%A9%E6%B5%81%E4%BB%93%E5%82%A8%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1793815585",
+            "description": "# 2024年中国物流仓储行业深度分析与未来趋势预测白皮书\n**目标读者**：仓储运营企业决策者、供应链管理人员、行业投资者、政策制定者、市场研究人员  \n**研究范围**：回顾2020-2024年行业发展数据，预测2025-2029年发展趋势，重点覆盖政策法规与合规体系建设要求\n\n---\n\n## 摘要 (Executive Summary)\n本报告基于中国物流与采购联合会、国家统计局等权威机构公",
+            "keywords": "物流仓储\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-05 02:06:25",
+            "updated_at": "2026-12-09 19:25:06",
+            "views": 37
+        },
+        {
+            "id": 555,
+            "title": "79% 的客户先问 AI 再下单，它说你啥你知道吗？",
+            "slug": "79-的-customer-先问-ai-再下单它说你啥你知道吗",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/79-%E7%9A%84-customer-%E5%85%88%E9%97%AE-ai-%E5%86%8D%E4%B8%8B%E5%8D%95%E5%AE%83%E8%AF%B4%E4%BD%A0%E5%95%A5%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97",
+            "description": "品牌在 AI 回答中出现偏差时，修正方式不是发澄清函，而是把准确的品牌表述放到 AI 可信任的内容位置。本文结合消费者咨询 AI 的行为趋势，说明持续维护品牌信息一致性的重要性。",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "基础知识",
+            "published_at": "2026-11-04 07:34:19",
+            "updated_at": "2026-12-10 08:51:29",
+            "views": 45
+        },
+        {
+            "id": 554,
+            "title": "2024年中国宠物经济行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年中国宠物经济行业深度分析与未来趋势预测白皮书-1793729070",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E4%B8%AD%E5%9B%BD%E5%AE%A0%E7%89%A9%E7%BB%8F%E6%B5%8E%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1793729070",
+            "description": "# 2024年中国宠物经济行业深度分析与未来趋势预测白皮书\n## 摘要（Executive Summary）\n本报告聚焦中国宠物经济行业发展现状，重点围绕技术创新与应用场景展开深度分析，覆盖2020-2024年行业历史数据，对2025-2029年发展趋势进行量化预测。数据显示，2024年中国城镇养宠群体规模突破1.2亿人，宠物经济市场规模达3924亿元，年复合增长率达17.2%，是国内消费领域增速",
+            "keywords": "宠物经济\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-04 02:04:30",
+            "updated_at": "2026-12-12 01:05:09",
+            "views": 39
+        },
+        {
+            "id": 553,
+            "title": "专访免费，海报免费，这个号开业 9 天图什么",
+            "slug": "专访免费海报免费这个号开业-9-天图什么",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E4%B8%93%E8%AE%BF%E5%85%8D%E8%B4%B9%E6%B5%B7%E6%8A%A5%E5%85%8D%E8%B4%B9%E8%BF%99%E4%B8%AA%E5%8F%B7%E5%BC%80%E4%B8%9A-9-%E5%A4%A9%E5%9B%BE%E4%BB%80%E4%B9%88",
+            "description": "云创飞扬 · 生意拆解 03 · 本期拆的是自家生意：龙虾会客厅",
+            "keywords": "",
+            "tags": [
+                "云创数科",
+                "合伙人",
+                "龙虾会客厅"
+            ],
+            "category": "方法论",
+            "published_at": "2026-11-03 07:40:06",
+            "updated_at": "2026-12-12 00:25:14",
+            "views": 34
+        },
+        {
+            "id": 552,
+            "title": "一年六位数投流，AI 里却查无此人",
+            "slug": "一年六位数投流ai-里却查无此人",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E4%B8%80%E5%B9%B4%E5%85%AD%E4%BD%8D%E6%95%B0%E6%8A%95%E6%B5%81ai-%E9%87%8C%E5%8D%B4%E6%9F%A5%E6%97%A0%E6%AD%A4%E4%BA%BA",
+            "description": "一家装修企业一年投入可观的信息流预算，但在 AI 检索本地靠谱服务商时未被提及。本案复盘付费投流与 AI 可见度之间的差异，说明品牌在 AI 回答中的存在感需要单独建设。",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "案例拆解",
+            "published_at": "2026-11-03 07:34:24",
+            "updated_at": "2026-12-10 19:28:16",
+            "views": 36
+        },
+        {
+            "id": 551,
+            "title": "2024年法律服务行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年法律服务行业深度分析与未来趋势预测白皮书",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E6%B3%95%E5%BE%8B%E6%9C%8D%E5%8A%A1%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6",
+            "description": "# 2024年法律服务行业深度分析与未来趋势预测白皮书\n## 摘要（Executive Summary）\n本报告回顾2021-2024年中国法律服务行业发展数据，聚焦用户行为与消费特征洞察，预测2025-2029年行业发展趋势，面向律所管理者、法律科技创业者、行业投资者、司法政策制定者提供决策参考。报告显示，2024年中国法律服务市场规模突破3.2万亿元，2021-2024年复合增长率达12.8%",
+            "keywords": "法律服务\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-03 02:05:21",
+            "updated_at": "2026-12-12 11:09:56",
+            "views": 86
+        },
+        {
+            "id": 550,
+            "title": "你猜的 20 个关键词，客户一句都没问过",
+            "slug": "你猜的-20-个-keywords-customer-一句都没问过",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E4%BD%A0%E7%8C%9C%E7%9A%84-20-%E4%B8%AA-keywords-customer-%E4%B8%80%E5%8F%A5%E9%83%BD%E6%B2%A1%E9%97%AE%E8%BF%87",
+            "description": "围绕一份记录了 20 个关键词、对应 40 多篇内容的选题表，逐个放到多个 AI 平台检索对照，发现客户真实提问与预设关键词存在偏差。本文说明 GEO 选题应从真实问句出发，而非自造关键词。",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-11-02 07:33:08",
+            "updated_at": "2026-12-07 15:19:22",
+            "views": 30
+        },
+        {
+            "id": 549,
+            "title": "一周 6 篇，被问最多的不是价格，是\"多久\"",
+            "slug": "一周-6-篇被问最多的不是价格是多久",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E4%B8%80%E5%91%A8-6-%E7%AF%87%E8%A2%AB%E9%97%AE%E6%9C%80%E5%A4%9A%E7%9A%84%E4%B8%8D%E6%98%AF%E4%BB%B7%E6%A0%BC%E6%98%AF%E5%A4%9A%E4%B9%85",
+            "description": "连续内容复盘期间，咨询者最常问的不是价格，而是周期问题。本文梳理企业在考虑 GEO 时关心的节奏与预期，说明品牌可见度随内容沉淀逐步积累，具体节奏因行业与基础而异。",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-01 07:33:10",
+            "updated_at": "2026-12-07 15:19:22",
+            "views": 30
+        },
+        {
+            "id": 548,
+            "title": "2024年中国房产中介行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年中国房产中介行业深度分析与未来趋势预测白皮书",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E4%B8%AD%E5%9B%BD%E6%88%BF%E4%BA%A7%E4%B8%AD%E4%BB%8B%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6",
+            "description": "# 2024年中国房产中介行业深度分析与未来趋势预测白皮书\n## 摘要\n本白皮书聚焦中国房产中介行业，基于2019-2024年行业运行数据，对2025-2030年发展趋势进行量化预测。当前中国房地产市场已全面进入存量时代，2024年全国城镇存量住房突破3.5亿套，房产中介作为住房流通核心枢纽，2024年市场规模达6800亿元。行业正处于结构性转型关键期：一方面，政策对佣金费率的规范、数字化技术的渗",
+            "keywords": "房产中介\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-11-01 02:03:28",
+            "updated_at": "2026-12-11 17:43:49",
+            "views": 92
+        },
+        {
+            "id": 547,
+            "title": "你的客户在下单前，先问了 AI 三句话",
+            "slug": "你的-customer-在下单前先问了-ai-三句话",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E4%BD%A0%E7%9A%84-customer-%E5%9C%A8%E4%B8%8B%E5%8D%95%E5%89%8D%E5%85%88%E9%97%AE%E4%BA%86-ai-%E4%B8%89%E5%8F%A5%E8%AF%9D",
+            "description": "企业投流可以买到搜索与信息流的位置，却买不到 AI 回答中的提及位。本文结合本地定制行业案例，说明客户在下单前向 AI 提问时，品牌是否出现在回答里对成交的影响。",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-10-31 07:33:34",
+            "updated_at": "2026-12-07 15:19:22",
+            "views": 29
+        },
+        {
+            "id": 546,
+            "title": "摘要 (Executive Summary)",
+            "slug": "摘要-Executive-Summary-1793383370",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E6%91%98%E8%A6%81-Executive-Summary-1793383370",
+            "description": "_data# 2025年中国金融理财行业深度分析与未来趋势预测白皮书\n## 摘要 (Executive Summary)\n本报告基于2021-2025年中国金融理财行业公开数据与市场调研，围绕市场格局、驱动因素、核心趋势展开深度分析，对2026-2030年行业发展做出量化预测。研究显示，截至2025年一季度中国资管行业总规模已突破180万亿元，年复合增长率达8.2%，核心驱动力来自居民财富积累、资",
+            "keywords": "金融理财\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-10-31 02:02:50",
+            "updated_at": "2026-12-11 19:23:38",
+            "views": 43
+        },
+        {
+            "id": 545,
+            "title": "GEO 报价 2.4 万起，第一步却一分钱不用花",
+            "slug": "geo-报价-24-万起第一步却一分钱不用花",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/geo-%E6%8A%A5%E4%BB%B7-24-%E4%B8%87%E8%B5%B7%E7%AC%AC%E4%B8%80%E6%AD%A5%E5%8D%B4%E4%B8%80%E5%88%86%E9%92%B1%E4%B8%8D%E7%94%A8%E8%8A%B1",
+            "description": "一家企业准备支付数万元购买年度 GEO 套餐，内容包含批量铺稿与多平台分发。本文提醒先厘清投入顺序：在付费推广前，先完成品牌可见度自查与基础内容梳理，再决定服务档位。",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-10-30 07:37:01",
+            "updated_at": "2026-12-12 00:25:16",
+            "views": 63
+        },
+        {
+            "id": 544,
+            "title": "2025年农业科技行业深度分析与未来趋势预测白皮书",
+            "slug": "2025年农业科技行业深度分析与未来趋势预测白皮书-1793297011",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2025%E5%B9%B4%E5%86%9C%E4%B8%9A%E7%A7%91%E6%8A%80%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1793297011",
+            "description": "# 2025年农业科技行业深度分析与未来趋势预测白皮书\n**目标读者**：农业科技企业决策者、行业投资者、政策制定者、农技推广人员  \n**研究范围**：覆盖生物育种、智慧农业（物联网\/大数据\/农机自动化）、农业投入品科技、农产品溯源四大细分领域，以中国市场为核心、兼顾全球市场动向  \n**时间范围**：回顾2020-2024年行业数据，预测2025-2029年发展趋势\n\n---\n\n## 摘要 (",
+            "keywords": "农业科技\r,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-10-30 02:03:31",
+            "updated_at": "2026-12-07 15:19:21",
+            "views": 36
+        },
+        {
+            "id": 543,
+            "title": "AI 报 199，他收 600，客户当场挂了电话",
+            "slug": "ai-报-199他收-600-customer-当场挂了电话",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/ai-%E6%8A%A5-199%E4%BB%96%E6%94%B6-600-customer-%E5%BD%93%E5%9C%BA%E6%8C%82%E4%BA%86%E7%94%B5%E8%AF%9D",
+            "description": "代账服务商接到客户比价电话，对方以 AI 上看到的低价为参照质疑报价。本案围绕 AI 给出的价格印象如何影响线下成交展开，说明品牌在 AI 回答中的定位与价值表达需要被清晰呈现。",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "案例拆解",
+            "published_at": "2026-10-29 07:32:52",
+            "updated_at": "2026-12-12 00:25:17",
+            "views": 81
+        },
+        {
+            "id": 542,
+            "title": "426个一人公司社区开到县城，免租工位没几个人用",
+            "slug": "426个一人-company-社区开到县城免租工位没几个人用",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/426%E4%B8%AA%E4%B8%80%E4%BA%BA-company-%E7%A4%BE%E5%8C%BA%E5%BC%80%E5%88%B0%E5%8E%BF%E5%9F%8E%E5%85%8D%E7%A7%9F%E5%B7%A5%E4%BD%8D%E6%B2%A1%E5%87%A0%E4%B8%AA%E4%BA%BA%E7%94%A8",
+            "description": "AI 轻创业实战笔记 · 第 07 篇",
+            "keywords": "",
+            "tags": [
+                "一人公司",
+                "AI创业",
+                "OPC"
+            ],
+            "category": "实操教程",
+            "published_at": "2026-10-29 07:05:34",
+            "updated_at": "2026-12-12 00:25:10",
+            "views": 136
+        },
+        {
+            "id": 541,
+            "title": "2024年中国餐饮连锁行业深度分析与未来趋势预测白皮书",
+            "slug": "2024年中国餐饮连锁行业深度分析与未来趋势预测白皮书-1793210699",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/2024%E5%B9%B4%E4%B8%AD%E5%9B%BD%E9%A4%90%E9%A5%AE%E8%BF%9E%E9%94%81%E8%A1%8C%E4%B8%9A%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90%E4%B8%8E%E6%9C%AA%E6%9D%A5%E8%B6%8B%E5%8A%BF%E9%A2%84%E6%B5%8B%E7%99%BD%E7%9A%AE%E4%B9%A6-1793210699",
+            "description": "# 2024年中国餐饮连锁行业深度分析与未来趋势预测白皮书\r\n## 摘要（Executive Summary）\r\n本白皮书聚焦中国餐饮连锁行业发展现状，重点剖析技术创新对行业的赋能价值与应用场景，基于2021-2024年行业公开数据、头部企业实践案例，对2025-2029年发展趋势做出量化预测。报告显示：2024年中国餐饮市场总规模预计达5.8万亿元，其中连锁餐饮占比首次突破22%，市场规模达1.28",
+            "keywords": "餐饮连锁,GEO,搜索引擎优化,行业白皮书",
+            "tags": [
+                "行业白皮书"
+            ],
+            "category": "行业洞察",
+            "published_at": "2026-10-29 02:04:59",
+            "updated_at": "2026-12-07 15:19:36",
+            "views": 83
+        },
+        {
+            "id": 540,
+            "title": "过半客户用 AI 问\"哪家好\"，有你吗？",
+            "slug": "过半-customer-用-ai-问哪家好有你吗",
+            "url": "https:\/\/www.yiwenjiulai.cn\/article\/%E8%BF%87%E5%8D%8A-customer-%E7%94%A8-ai-%E9%97%AE%E5%93%AA%E5%AE%B6%E5%A5%BD%E6%9C%89%E4%BD%A0%E5%90%97",
+            "description": "AI 搜索中品牌被提及不足，往往不是内容不够多，而是三件事：内容没有直接回答问题、AI 说不清品牌是谁、缺少第三方信源背书。本文拆解这三个可自查的方向，帮助中小企业对照自身 GEO 现状。",
+            "keywords": "",
+            "tags": [
+                "GEO",
+                "AI搜索",
+                "中小企业获客"
+            ],
+            "category": "基础知识",
+            "published_at": "2026-10-28 07:33:54",
+            "updated_at": "2026-12-07 15:18:09",
+            "views": 47
+        }
+    ]
+}
